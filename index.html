@@ -20,6 +20,26 @@
     .process{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{padding:22px;border-left:1px solid #747bff70;position:relative}.num{font:700 12px 'Space Grotesk';color:var(--cyan);letter-spacing:.15em}.step h3{font-size:17px;margin:12px 0 8px}.step p{font-size:13px;line-height:1.7;color:var(--muted)}
     .human{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;border:1px solid #8e80ff40;background:linear-gradient(120deg,#172044a8,#1c1437a8);padding:40px;border-radius:24px}.human h2{font-size:clamp(28px,4vw,42px);margin:12px 0}.human p{color:#b9bbd4;line-height:1.8}.approval{display:flex;gap:13px;align-items:center;padding:16px;border-radius:13px;background:#0c1028a8;border:1px solid #35e6ed42;margin-top:18px}.check{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#35e6ed20;color:var(--cyan);font-size:18px}.approval strong{display:block;font-size:13px}.approval small{color:var(--muted);font-size:11px}
     .cta{text-align:center;padding:70px 24px;border:1px solid #8c7aff55;border-radius:26px;background:radial-gradient(ellipse at 50% 0%,#6b64ff30,transparent 65%),linear-gradient(135deg,#151b3a,#17112e)}.cta h2{font-size:clamp(32px,4vw,48px);margin:0 0 13px}.cta p{color:var(--muted);margin:0 auto 26px;max-width:620px;line-height:1.7}.footer{padding:30px 0 40px;border-top:1px solid #ffffff13;color:#888ba9;font-size:11px}.footrow{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footrow strong{color:#d9dcf5}
+    
+    .visual{isolation:isolate}.orbit{position:absolute;border:1px solid #35e6ed55;border-radius:50%;transform:rotate(-24deg);z-index:-1}.orbit-one{width:540px;height:210px;box-shadow:0 0 28px #35e6ed20}.orbit-two{width:470px;height:300px;border-color:#a66bff66;transform:rotate(38deg);box-shadow:0 0 35px #a66bff20}
+    .video-box{background:radial-gradient(ellipse at 50% 48%,#2762a9 0%,#142c61 36%,#11152f 72%);border:1px solid #42e7ff8c;box-shadow:inset 0 0 35px #26cfff35,0 0 25px #2c9cff25}
+    .video-grid{position:absolute;inset:0;background:linear-gradient(90deg,#50dfff18 1px,transparent 1px),linear-gradient(#50dfff18 1px,transparent 1px);background-size:28px 28px;mask-image:radial-gradient(ellipse,black,transparent 85%)}
+    .scan-frame{position:absolute;inset:24px 50px;border:1px solid #5ceeff9c;border-radius:9px;box-shadow:0 0 18px #36dfff55}
+    .scan-frame:before,.scan-frame:after{content:"";position:absolute;width:18px;height:18px;border-color:#73f8ff;border-style:solid}.scan-frame:before{top:-2px;left:-2px;border-width:2px 0 0 2px}.scan-frame:after{bottom:-2px;right:-2px;border-width:0 2px 2px 0}
+    .timecode,.corner-tag{position:absolute;bottom:10px;font:600 9px 'Space Grotesk';letter-spacing:.12em;color:#bdfaff}.timecode{left:12px}.corner-tag{right:12px;color:#75f4ef}
+    .holo-card{position:absolute;z-index:2;padding:15px 17px;border:1px solid #55eaff66;border-radius:13px;background:linear-gradient(145deg,#101d3bd9,#171538d9);backdrop-filter:blur(14px);box-shadow:0 12px 35px #0007,0 0 24px #2ce7ff20;font:600 9px 'Space Grotesk';letter-spacing:.08em;color:#c9faff}
+    .holo-label{display:block;color:#76eefa;font-size:8px;margin-bottom:10px}.holo-card b{display:block;font-size:8px;color:#a7b4d7;margin-top:9px}.holo-left{left:-20px;top:75px;transform:rotate(-7deg)}.holo-right{right:-8px;bottom:65px;transform:rotate(6deg);min-width:155px}
+    .mini-wave{display:flex;align-items:center;gap:3px;height:30px}.mini-wave i{width:3px;height:var(--h);border-radius:5px;background:linear-gradient(var(--cyan),var(--violet));box-shadow:0 0 7px #35e6ed66}
+    .score{font:700 32px 'Space Grotesk';color:#fff;letter-spacing:-.05em}.score span{font-size:12px;color:#8d9abd}.score-line{height:4px;background:#ffffff20;border-radius:8px;margin-top:8px}.score-line i{display:block;width:92%;height:100%;background:linear-gradient(90deg,var(--cyan),var(--pink));border-radius:8px;box-shadow:0 0 12px #35e6ed}
+    .visual:after{content:"";position:absolute;width:85%;height:55px;bottom:20px;background:linear-gradient(90deg,transparent,#35e6ed20,#a66bff28,transparent);filter:blur(18px);z-index:-1}
+    .cinematic{padding:18px 0 60px}.cinema-panel{position:relative;overflow:hidden;min-height:245px;border:1px solid #54dff85c;border-radius:22px;background:radial-gradient(ellipse at 15% 50%,#14517a88,transparent 38%),radial-gradient(ellipse at 85% 50%,#5b2b8c66,transparent 40%),linear-gradient(110deg,#0b1631,#10102b 55%,#160e2b);box-shadow:0 20px 60px #0005,inset 0 0 45px #3a75ff18;display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;padding:32px;gap:20px}
+    .cinema-panel:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 49.8%,#65eaff30 50%,transparent 50.2%),linear-gradient(#65eaff16 1px,transparent 1px);background-size:100% 100%,100% 36px;mask-image:linear-gradient(90deg,transparent,black,transparent);pointer-events:none}
+    .cinema-stat{position:relative;text-align:center}.cinema-stat strong{display:block;font:700 clamp(25px,3vw,40px) 'Space Grotesk';background:linear-gradient(90deg,var(--cyan),#b3a0ff,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}.cinema-stat span{display:block;color:#c4c9e8;font-size:11px;letter-spacing:.13em;text-transform:uppercase;margin-top:7px}
+    .cinema-core{position:relative;margin:auto;width:108px;height:108px;border:1px solid #58eaffaa;border-radius:50%;display:grid;place-items:center;box-shadow:0 0 25px #35e6ed44,inset 0 0 24px #35e6ed22;background:radial-gradient(circle,#1d4773,#0c1530 70%);font:700 29px 'Space Grotesk';color:#a9faff}
+    .cinema-core:before,.cinema-core:after{content:"";position:absolute;inset:-12px;border:1px solid #a66bff66;border-radius:50%;transform:rotateX(65deg)}.cinema-core:after{inset:-23px;border-color:#35e6ed44;transform:rotateY(65deg)}
+    @media(max-width:850px){.holo-left{left:0;top:25px}.holo-right{right:0;bottom:25px}.cinema-panel{grid-template-columns:1fr;min-height:unset;padding:28px}.cinema-core{width:80px;height:80px;order:-1}}
+    @media(max-width:560px){.holo-card{padding:10px 12px}.holo-left{top:0;left:-3px}.holo-right{bottom:5px;right:-3px}.screen{width:95%}.orbit-one{width:360px}.orbit-two{width:330px}}
+
     @keyframes spin{to{transform:rotate(360deg)}}@media(max-width:850px){.hero{grid-template-columns:1fr;padding:72px 0 50px;gap:15px}.visual{min-height:390px}.grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}.human{grid-template-columns:1fr}.navlinks{display:none}}@media(max-width:560px){.wrap{width:min(100% - 30px,1160px)}.grid{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.visual{min-height:330px}.orb{width:260px;height:260px}.screen{padding:15px}.video-box{height:150px}.human{padding:25px}.nav{height:70px}section{padding:55px 0}}
   </style>
 </head>
@@ -37,14 +57,25 @@
       <p class="lead">Transformá videos extensos en clips estratégicos. CECH VIDEO CLIPPER utiliza inteligencia artificial para detectar momentos con potencial, orientados a comunicar, atraer audiencias y acercar oportunidades.</p>
       <div class="actions"><a class="btn primary" href="https://wa.me/5492944247182" target="_blank" rel="noopener">Solicitar información <span>↗</span></a><a class="btn secondary" href="#proceso">Conocer la herramienta <span>↓</span></a></div>
     </div>
-    <div class="visual" aria-label="Representación visual del análisis audiovisual"><div class="orb"></div><div class="screen">
-      <div class="screen-top"><span>CECH / VIDEO INTELLIGENCE</span><span class="live">● SISTEMA DE ANÁLISIS</span></div>
-      <div class="video-box"><div class="play">▶</div></div>
-      <div class="wave"><i style="--h:9px"></i><i style="--h:18px"></i><i style="--h:25px"></i><i style="--h:14px"></i><i style="--h:30px"></i><i style="--h:19px"></i><i style="--h:11px"></i><i style="--h:26px"></i><i style="--h:16px"></i><i style="--h:31px"></i><i style="--h:20px"></i><i style="--h:12px"></i><i style="--h:27px"></i><i style="--h:17px"></i><i style="--h:10px"></i><i style="--h:23px"></i><i style="--h:15px"></i><i style="--h:29px"></i><i style="--h:18px"></i><i style="--h:11px"></i><i style="--h:25px"></i><i style="--h:16px"></i><i style="--h:30px"></i></div>
-      <div class="scan"><span>LECTURA DE CONTENIDO</span><strong>ANÁLISIS CON IA</strong></div><div class="meter"><span></span></div>
-      <div class="scan"><span>ENFOQUE</span><strong>OBJETIVO COMERCIAL</strong></div>
-    </div></div>
+    <div class="visual" aria-label="Visualización futurista de inteligencia audiovisual">
+      <div class="orb"></div>
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="holo-card holo-left"><span class="holo-label">AUDIO / WAVEFORM</span><div class="mini-wave"><i style="--h:8px"></i><i style="--h:25px"></i><i style="--h:17px"></i><i style="--h:9px"></i><i style="--h:26px"></i><i style="--h:18px"></i><i style="--h:10px"></i><i style="--h:27px"></i><i style="--h:19px"></i><i style="--h:11px"></i><i style="--h:28px"></i><i style="--h:20px"></i><i style="--h:12px"></i><i style="--h:29px"></i><i style="--h:21px"></i><i style="--h:13px"></i><i style="--h:30px"></i><i style="--h:22px"></i><i style="--h:14px"></i><i style="--h:31px"></i><i style="--h:23px"></i><i style="--h:15px"></i><i style="--h:32px"></i><i style="--h:24px"></i></div><b>SEÑAL DETECTADA</b></div>
+      <div class="screen">
+        <div class="screen-top"><span>CECH / VIDEO INTELLIGENCE</span><span class="live">● IA ACTIVA</span></div>
+        <div class="video-box">
+          <div class="video-grid"></div><div class="scan-frame"></div>
+          <div class="play">▶</div><span class="timecode">00:12:48:06</span>
+          <span class="corner-tag">MOMENTO DESTACADO</span>
+        </div>
+        <div class="wave"><i style="--h:9px"></i><i style="--h:18px"></i><i style="--h:25px"></i><i style="--h:14px"></i><i style="--h:30px"></i><i style="--h:19px"></i><i style="--h:11px"></i><i style="--h:26px"></i><i style="--h:16px"></i><i style="--h:31px"></i><i style="--h:20px"></i><i style="--h:12px"></i><i style="--h:27px"></i><i style="--h:17px"></i><i style="--h:10px"></i><i style="--h:23px"></i><i style="--h:15px"></i><i style="--h:29px"></i><i style="--h:18px"></i><i style="--h:11px"></i><i style="--h:25px"></i><i style="--h:16px"></i><i style="--h:30px"></i></div>
+        <div class="scan"><span>LECTURA DE CONTENIDO</span><strong>ANÁLISIS CON IA</strong></div><div class="meter"><span></span></div>
+        <div class="scan"><span>ENFOQUE</span><strong>OBJETIVO COMERCIAL</strong></div>
+      </div>
+      <div class="holo-card holo-right"><span class="holo-label">POTENCIAL DEL CLIP</span><strong class="score">92<span>/100</span></strong><div class="score-line"><i></i></div><b>GANCHO · CLARIDAD · INTERÉS</b></div>
+    </div>
   </div>
+  <section class="cinematic" aria-label="Inteligencia audiovisual en acción"><div class="wrap"><div class="cinema-panel"><div class="cinema-stat"><strong>IA</strong><span>Lectura inteligente del contenido</span></div><div class="cinema-core">CECH</div><div class="cinema-stat"><strong>CLIPS</strong><span>Momentos con intención estratégica</span></div></div></div></section>
   <section id="potencial"><div class="wrap"><div class="section-head"><div class="kicker">Más que recortar videos</div><h2>Encontrá el momento que vale la pena compartir.</h2><p>Una herramienta pensada para que cada fragmento tenga una intención y se conecte con un objetivo de comunicación.</p></div>
     <div class="grid">
       <article class="card"><div class="icon">⌕</div><h3>Detección inteligente</h3><p>La IA analiza la transcripción y propone momentos destacados según su claridad, gancho e interés potencial.</p></article>
